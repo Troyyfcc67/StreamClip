@@ -1,0 +1,33 @@
+[general]
+output_dir = "clips"
+buffer_dir = "buffer"
+buffer_minutes = 8
+clip_retain_hours = 2
+
+[web]
+host = "127.0.0.1"
+port = 5000
+
+[judge]
+base_url = "https://openrouter.ai/api/v1"
+model = "google/gemma-4-31b-it:free"
+api_key_env = "OPENROUTER_API_KEY"
+min_score = 7
+context = "Find funny, surprising, or entertaining moments."
+
+[clip]
+logo_enabled = false
+preset = "veryfast"
+
+[autopost]
+enabled = false
+facebook_enabled = false
+instagram_enabled = false
+youtube_enabled = false
+tiktok_enabled = false
+page_id = ""
+ig_user_id = ""
+page_name = ""
+ig_username = ""
+page_token = ""
+

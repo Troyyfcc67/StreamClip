@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>streamclip</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23A8E10C'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%230A0F0A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div class="app">
+  <aside class="side">
+    <a class="brand" href="#live" title="streamclip"><span class="ico">▶</span><span class="brand-txt">STREAMCLIP <span class="live-badge">● LIVE</span></span></a>
+    <p class="side-note">Your personal clip studio</p>
+    <nav id="nav" aria-label="Sections"></nav>
+    <section class="side-block" aria-label="Sessions">
+      <h2>SESSIONS</h2>
+      <div id="sessions"><p class="hint">No channels yet.</p></div>
+    </section>
+    <section class="side-block plan" aria-label="Plan">
+      <h2>LOCAL WORKSPACE</h2>
+      <p class="hint">Clips and recordings live on this PC.</p>
+    </section>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="watcher" id="watcher" role="status"></div>
+      <button class="act" type="button" id="clip-url-top">✨ Find Viral Clips</button>
+      <a class="act go" href="#live" id="clip-now-top">✂ Clip now</a>
+      <a class="act" href="#pending">My clips →</a>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

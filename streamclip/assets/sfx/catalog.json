@@ -1,0 +1,266 @@
+[
+  {
+    "id": "sfx_4",
+    "num": 4,
+    "name": "CASH",
+    "file": "sfx_4.wav",
+    "duration": 1.12,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_5",
+    "num": 5,
+    "name": "WRONG",
+    "file": "sfx_5.wav",
+    "duration": 0.89,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_10",
+    "num": 10,
+    "name": "ANIME WOW",
+    "file": "sfx_10.wav",
+    "duration": 2.85,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_12",
+    "num": 12,
+    "name": "PUNCH",
+    "file": "sfx_12.wav",
+    "duration": 0.34,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_17",
+    "num": 17,
+    "name": "PARTY HORN",
+    "file": "sfx_17.wav",
+    "duration": 0.81,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_21",
+    "num": 21,
+    "name": "SUDDEN SUSPENSE",
+    "file": "sfx_21.wav",
+    "duration": 1.1,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_22",
+    "num": 22,
+    "name": "BOOM",
+    "file": "sfx_22.wav",
+    "duration": 1.2,
+    "ai_auto": true
+  },
+  {
+    "id": "sfx_29",
+    "num": 29,
+    "name": "FAAHHH",
+    "file": "sfx_29.wav",
+    "duration": 2.25,
+    "ai_auto": true
+  },
+  {
+    "id": "sfx_30",
+    "num": 30,
+    "name": "DUCK TOY",
+    "file": "sfx_30.wav",
+    "duration": 0.83,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_36",
+    "num": 36,
+    "name": "AMONG US",
+    "file": "sfx_36.wav",
+    "duration": 3.88,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_41",
+    "num": 41,
+    "name": "CORE",
+    "file": "sfx_41.wav",
+    "duration": 0.69,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_43",
+    "num": 43,
+    "name": "OMG...",
+    "file": "sfx_43.wav",
+    "duration": 1.57,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_44",
+    "num": 44,
+    "name": "DISAPPOINTED",
+    "file": "sfx_44.wav",
+    "duration": 3.67,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_45",
+    "num": 45,
+    "name": "ALIENS",
+    "file": "sfx_45.wav",
+    "duration": 7.39,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_46",
+    "num": 46,
+    "name": "WHAT BUTTON",
+    "file": "sfx_46.wav",
+    "duration": 4.06,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_48",
+    "num": 48,
+    "name": "YEET",
+    "file": "sfx_48.wav",
+    "duration": 0.57,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_50",
+    "num": 50,
+    "name": "RIZZZ",
+    "file": "sfx_50.wav",
+    "duration": 1.37,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_60",
+    "num": 60,
+    "name": "EXPLOSION",
+    "file": "sfx_60.wav",
+    "duration": 2.57,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_63",
+    "num": 63,
+    "name": "CASH REGISTER",
+    "file": "sfx_63.wav",
+    "duration": 0.83,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_64",
+    "num": 64,
+    "name": "CARTOON SUDDEN",
+    "file": "sfx_64.wav",
+    "duration": 0.68,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_70",
+    "num": 70,
+    "name": "INCORRECT",
+    "file": "sfx_70.wav",
+    "duration": 0.28,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_72",
+    "num": 72,
+    "name": "SAD VIOLIN",
+    "file": "sfx_72.wav",
+    "duration": 4.49,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_74",
+    "num": 74,
+    "name": "WINDOWS ERROR",
+    "file": "sfx_74.wav",
+    "duration": 0.83,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_76",
+    "num": 76,
+    "name": "DEXTER MEME",
+    "file": "sfx_76.wav",
+    "duration": 10.59,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_80",
+    "num": 80,
+    "name": "UNDERTAKER BELL",
+    "file": "sfx_80.wav",
+    "duration": 3.64,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_82",
+    "num": 82,
+    "name": "OUGH",
+    "file": "sfx_82.wav",
+    "duration": 0.36,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_84",
+    "num": 84,
+    "name": "TERRIFYING",
+    "file": "sfx_84.wav",
+    "duration": 3.62,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_86",
+    "num": 86,
+    "name": "DEMAGE",
+    "file": "sfx_86.wav",
+    "duration": 0.4,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_89",
+    "num": 89,
+    "name": "NONI",
+    "file": "sfx_89.wav",
+    "duration": 1.1,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_91",
+    "num": 91,
+    "name": "LOW HONOR",
+    "file": "sfx_91.wav",
+    "duration": 2.68,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_94",
+    "num": 94,
+    "name": "HUH CAT",
+    "file": "sfx_94.wav",
+    "duration": 0.43,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_99",
+    "num": 99,
+    "name": "AUGH?",
+    "file": "sfx_99.wav",
+    "duration": 0.66,
+    "ai_auto": false
+  },
+  {
+    "id": "sfx_100",
+    "num": 100,
+    "name": "CHICKEN ON TREE",
+    "file": "sfx_100.wav",
+    "duration": 3.55,
+    "ai_auto": false
+  }
+]
