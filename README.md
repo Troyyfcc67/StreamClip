@@ -25,7 +25,7 @@ Copy-Item config.example.toml config.toml
 .\.venv\Scripts\python.exe run.py app
 ```
 
-The repository is private. Sign in to GitHub with an account that has access when Git prompts.
+No GitHub account is needed to clone this public repository.
 
 The first transcription downloads the Whisper speech model. Keep internet access available for this step. The Windows desktop interface uses Microsoft Edge WebView2. Install the WebView2 Runtime from Microsoft if the desktop window cannot start.
 
